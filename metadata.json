@@ -1,0 +1,6 @@
+{
+  "name": "Erçek Kuaför Salonu",
+  "description": "Körfez, Kocaeli erkek kuaförü web sitesi, saç ve sakal bakımı blogu ve yönetim paneli.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
